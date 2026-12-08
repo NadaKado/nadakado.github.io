@@ -119,6 +119,11 @@ nav.scrolled{background:rgba(5,13,32,.88);backdrop-filter:blur(14px);border-bott
 .sample .track i{display:block;height:100%;width:0;background:var(--gold)}
 .note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:22px;font-style:italic}
 
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.chip{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:3px 11px;border:1px solid var(--line);border-radius:30px;color:var(--gold2)}
+.sample.hidden{display:none}
+.sample .meta small{display:block}
+
 /* offer */
 .offer{background:linear-gradient(rgba(5,13,32,.88),rgba(5,13,32,.94)),url('post-9_studio.jpg') center/cover fixed}
 .pricebox{max-width:960px;margin:60px auto 0;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--gold);border-radius:20px;overflow:hidden;background:rgba(8,22,51,.85);backdrop-filter:blur(6px);box-shadow:0 50px 100px -40px #000}
@@ -199,7 +204,7 @@ footer .socials a{color:var(--gold2)}
 
 <nav id="nav">
   <div class="wrap nav-in">
-    <a href="#top" class="brand"><img src="NadaKado_Logo_Tone_Match%20(1).jpg" alt="Logo NadaKado"><span class="gold-text">NADAKADO</span></a>
+    <a href="#top" class="brand"><img src="NadaKado_Logo_Tone_Match%20(1).jpg" alt="Logo NadaKado"><span class="gold-text">NadaKado</span></a>
     <div class="links" id="links">
       <a href="#momen">Momen</a>
       <a href="#cara">Cara Pesan</a>
@@ -297,24 +302,8 @@ footer .socials a{color:var(--gold2)}
     <div class="eyebrow rv">Dengarkan Sendiri</div>
     <h2 class="rv d1">Rasakan <span class="gold-text">kualitasnya.</span></h2>
     <p class="lead rv d2" style="margin-top:18px">Putar contoh lagu di bawah ini. Gunakan earphone untuk pengalaman terbaik.</p>
-    <div class="sample-list">
-      <div class="sample rv" data-src="Where%20My%20Heart%20Belongs%20(2).mp3">
-        <button class="play" aria-label="Putar">▶</button>
-        <div class="meta"><b>Where My Heart Belongs</b><small>ANNIVERSARY &amp; CINTA · vokal pria</small><div class="track"><i></i></div></div>
-      </div>
-      <div class="sample rv d1" data-src="Cinta%20Ibu%20Memelukmu%20(1).mp3">
-        <button class="play" aria-label="Putar">▶</button>
-        <div class="meta"><b>Cinta Ibu Memelukmu</b><small>WISUDA · hadiah dari Ibu untuk anaknya</small><div class="track"><i></i></div></div>
-      </div>
-      <div class="sample rv d2" data-src="Hari%20Istimewa.mp3">
-        <button class="play" aria-label="Putar">▶</button>
-        <div class="meta"><b>Hari Istimewa</b><small>ULANG TAHUN IBU · sound gift dari anak</small><div class="track"><i></i></div></div>
-      </div>
-      <div class="sample rv" data-src="Suspended%20Dreams.mp3">
-        <button class="play" aria-label="Putar">▶</button>
-        <div class="meta"><b>Suspended Dreams</b><small>INSTRUMENTAL PIANO · tenang &amp; elegan</small><div class="track"><i></i></div></div>
-      </div>
-    </div>
+    <div class="sample-list" id="sampleList"></div>
+    <div style="margin-top:34px"><button class="btn btn-ghost" id="moreBtn" type="button">Tampilkan Semua Lagu ↓</button></div>
     <p class="note" id="audioNote"></p>
   </div>
 </section>
@@ -495,6 +484,37 @@ for(let i=0;i<34;i++){const b=document.createElement('i');b.style.animationDelay
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
+// ===== DAFTAR LAGU CONTOH =====
+// Edit di sini saja: file, judul, momen (tag), bahasa, keterangan.
+// Urutan selang-seling bahasa (EN/ID) dan momen supaya tidak monoton.
+const SONGS=[
+ {file:"Where My Heart Belongs (2).mp3",title:"Where My Heart Belongs",tag:"Anniversary & Cinta",lang:"English",desc:"Vokal pria untuk pasangan"},
+ {file:"Cinta Ibu Memelukmu (1).mp3",title:"Cinta Ibu Memelukmu",tag:"Wisuda",lang:"Indonesia",desc:"Hadiah dari Ibu untuk anaknya"},
+ {file:"Toast to You.mp3",title:"Toast to You",tag:"Perayaan",lang:"English",desc:"Rayakan pencapaian orang tersayang"},
+ {file:"Kau Hadir.mp3",title:"Kau Hadir",tag:"Cinta",lang:"Indonesia",desc:"Ungkapan syukur atas kehadirannya"},
+ {file:"Endless Sky.mp3",title:"Endless Sky",tag:"Kangen & Jarak Jauh",lang:"English",desc:"Dekat di hati, meski terpisah jarak"},
+ {file:"Hari Istimewa.mp3",title:"Hari Istimewa",tag:"Ulang Tahun Ibu",lang:"Indonesia",desc:"Sound gift dari anak untuk Ibu"},
+ {file:"Life Is Golden.mp3",title:"Life Is Golden",tag:"Apresiasi Hidup",lang:"English",desc:"Pengingat bahwa hidupnya berharga"},
+ {file:"Dirimu (3).mp3",title:"Dirimu",tag:"Romantis",lang:"Indonesia",desc:"Lagu cinta untuk sang kekasih"},
+ {file:"Celebrate Your Life.mp3",title:"Celebrate Your Life",tag:"Perayaan",lang:"English",desc:"Rayakan setiap langkah hidupnya"},
+ {file:"Suspended Dreams.mp3",title:"Suspended Dreams",tag:"Instrumental",lang:"Piano",desc:"Tenang, elegan, tanpa vokal"}
+];
+const VISIBLE=5, list=document.getElementById('sampleList');
+SONGS.forEach((x,i)=>{
+  const d=document.createElement('div');
+  d.className='sample rv'+(i>=VISIBLE?' hidden':'');
+  d.dataset.src=encodeURI(x.file);
+  d.innerHTML='<button class="play" aria-label="Putar '+x.title+'">▶</button><div class="meta"><b>'+x.title+'</b><div class="chips"><span class="chip">'+x.tag+'</span><span class="chip">'+x.lang+'</span></div><small style="margin-top:6px">'+x.desc+'</small><div class="track"><i></i></div></div>';
+  list.appendChild(d); io.observe(d);
+});
+const moreBtn=document.getElementById('moreBtn');
+moreBtn.onclick=()=>{
+  const open=moreBtn.dataset.open==='1';
+  list.querySelectorAll('.sample').forEach((el,i)=>{ if(i>=VISIBLE) el.classList.toggle('hidden',open); });
+  moreBtn.dataset.open=open?'0':'1';
+  moreBtn.textContent=open?'Tampilkan Semua Lagu ↓':'Tampilkan Lebih Sedikit ↑';
+};
+
 // audio samples
 let current=null;
 document.querySelectorAll('.sample').forEach(s=>{
@@ -534,4 +554,4 @@ Mohon info langkah pembayaran selanjutnya. Terima kasih 🙏`;
 });
 </script>
 </body>
-  </html>
+</html>
