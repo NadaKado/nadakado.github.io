@@ -2,491 +2,322 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NadaKado — Lagu Custom untuk Momen Spesial</title>
-<meta name="description" content="Hadiah yang bisa didengar. NadaKado membuat lagu custom dengan nama, cerita, dan kenangan orang tersayangmu. Rp 100.000 per lagu. Revisi hingga 3x.">
+<meta name="description" content="Hadiah yang bisa didengar. Lagu custom dengan nama, cerita, dan kenangan orang tersayangmu. Rp 100.000 per lagu. Revisi hingga 3x.">
 <meta property="og:title" content="NadaKado — Kado Terindah yang Bisa Didengar">
-<meta property="og:description" content="Lagu custom untuk ulang tahun, anniversary, wisuda, kangen, dan momen spesial lainnya.">
-<meta property="og:image" content="post-1_hadiah-waveform.jpg">
-<meta name="theme-color" content="#081633">
+<meta property="og:image" content="87f2be1b-8b51-453a-910a-87b945dd8304.webp">
+<meta name="theme-color" content="#050d20">
 <link rel="icon" href="NadaKado_Logo_Tone_Match%20(1).jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="87f2be1b-8b51-453a-910a-87b945dd8304.webp">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --navy:#081633; --navy2:#0c1f47; --navy3:#050d20;
-  --gold:#d9b25f; --gold2:#f3dc9a; --gold3:#a98233;
-  --ivory:#f6efe0; --muted:#aab3c7;
-  --line:rgba(217,178,95,.28);
-  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Montserrat',system-ui,sans-serif;
-}
+:root{--navy:#081633;--navy2:#0c1f47;--ink:#040a19;--gold:#d9b25f;--gold2:#f3dc9a;--gold3:#a98233;--ivory:#f6efe0;--muted:#aab3c7;--line:rgba(217,178,95,.26);--serif:'Cormorant Garamond',Georgia,serif;--sans:'Montserrat',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--navy3);color:var(--ivory);font-family:var(--sans);font-weight:300;line-height:1.75;overflow-x:hidden}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-.gold-text{background:linear-gradient(110deg,var(--gold3),var(--gold2) 40%,var(--gold) 60%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;letter-spacing:.2px}
-h2{font-size:clamp(2rem,4.4vw,3.4rem)}
-.eyebrow{font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:500;display:flex;align-items:center;gap:14px;margin-bottom:18px}
-.eyebrow::before{content:"";width:38px;height:1px;background:var(--gold)}
-.center .eyebrow{justify-content:center}.center .eyebrow::after{content:"";width:38px;height:1px;background:var(--gold)}
-section{padding:110px 0;position:relative}
-.lead{color:var(--muted);max-width:640px;font-size:1.02rem}
-.center{text-align:center}.center .lead{margin-inline:auto}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 34px;border-radius:60px;font-weight:600;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;border:0;transition:.35s;font-family:var(--sans)}
-.btn-gold{background:linear-gradient(120deg,var(--gold3),var(--gold2) 50%,var(--gold));color:#1a1204;box-shadow:0 10px 40px -10px rgba(217,178,95,.6)}
-.btn-gold:hover{transform:translateY(-3px);box-shadow:0 18px 50px -10px rgba(217,178,95,.85)}
-.btn-ghost{border:1px solid var(--gold);color:var(--gold2);background:transparent}
-.btn-ghost:hover{background:rgba(217,178,95,.12)}
-
+body{background:var(--ink);color:var(--ivory);font-family:var(--sans);font-weight:300;line-height:1.75;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.06;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.g{background:linear-gradient(110deg,var(--gold3),var(--gold2) 40%,var(--gold) 60%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08}
+h2{font-size:clamp(2.2rem,4.8vw,3.8rem)}
+.kicker{font-family:var(--serif);font-style:italic;font-size:1.25rem;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:14px}
+.kicker::before{content:"";width:46px;height:1px;background:var(--gold)}
+.c{text-align:center}.c .kicker{justify-content:center}.c .kicker::after{content:"";width:46px;height:1px;background:var(--gold)}
+section{padding:130px 0;position:relative}
+.lead{color:var(--muted);max-width:620px;font-size:1.02rem}.c .lead{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 38px;border-radius:2px;font-weight:600;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;border:0;transition:.4s;font-family:var(--sans)}
+.btn-gold{background:linear-gradient(120deg,var(--gold3),var(--gold2) 50%,var(--gold));color:#1a1204;box-shadow:0 12px 44px -12px rgba(217,178,95,.7)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 20px 60px -10px rgba(217,178,95,.9)}
+.btn-ghost{border:1px solid var(--gold);color:var(--gold2)}.btn-ghost:hover{background:rgba(217,178,95,.12)}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 /* nav */
-nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.4s;padding:18px 0}
-nav.scrolled{background:rgba(5,13,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:10px 0}
+nav{position:fixed;inset:0 0 auto;z-index:50;padding:22px 0;transition:.4s}
+nav.s{background:rgba(4,10,25,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:10px 0}
 .nav-in{display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:1.5rem;font-weight:700;letter-spacing:.08em}
-.brand img{width:42px;height:42px;border-radius:10px;object-fit:cover;border:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:1.55rem;font-weight:700;letter-spacing:.1em}
+.brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid var(--gold)}
 .links{display:flex;gap:30px;align-items:center}
-.links a{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ivory);opacity:.8;transition:.3s}
-.links a:hover{color:var(--gold2);opacity:1}
+.links a{font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;opacity:.85}.links a:hover{color:var(--gold2)}
 .burger{display:none;background:none;border:0;color:var(--gold);font-size:1.7rem;cursor:pointer}
-
 /* hero */
-.hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 90px;
-  background:linear-gradient(90deg,rgba(5,13,32,.97) 0%,rgba(5,13,32,.82) 45%,rgba(5,13,32,.35) 100%),url('post-1_hadiah-waveform.jpg') center/cover no-repeat;}
-.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:180px;background:linear-gradient(transparent,var(--navy3))}
-.hero h1{font-size:clamp(2.7rem,7vw,5.6rem);margin-bottom:26px}
-.hero p.lead{font-size:1.12rem;margin-bottom:40px}
-.hero-cta{display:flex;gap:16px;flex-wrap:wrap;position:relative;z-index:2}
-.bars{display:flex;align-items:center;gap:4px;height:46px;margin-bottom:30px}
+.hero{min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:150px 0 110px}
+.hero .bg{position:absolute;inset:0;background:url('87f2be1b-8b51-453a-910a-87b945dd8304.webp') 50% 32%/cover;animation:kb 26s ease-out both}
+@keyframes kb{from{transform:scale(1.18)}to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(4,10,25,.97) 0%,rgba(4,10,25,.8) 42%,rgba(4,10,25,.2) 100%),linear-gradient(transparent 60%,var(--ink))}
+.lb{position:absolute;left:0;right:0;height:5vh;background:#000;z-index:2}.lb.t{top:0}.lb.b{bottom:0}
+.hero .wrap{position:relative;z-index:3}
+.hero h1{font-size:clamp(3rem,7.6vw,6.4rem);margin-bottom:28px;animation:up 1.6s .3s both}
+.hero .lead{font-size:1.12rem;margin-bottom:42px;animation:up 1.6s .6s both}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;animation:up 1.6s .9s both}
+@keyframes up{from{opacity:0;transform:translateY(30px);filter:blur(6px)}}
+.bars{display:flex;align-items:center;gap:4px;height:46px;margin-bottom:28px}
 .bars i{width:3px;background:linear-gradient(var(--gold2),var(--gold3));border-radius:3px;animation:eq 1.2s ease-in-out infinite}
 @keyframes eq{0%,100%{height:8px}50%{height:44px}}
-.hero-badges{display:flex;gap:34px;flex-wrap:wrap;margin-top:56px;position:relative;z-index:2}
-.hero-badges div{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.hero-badges b{display:block;font-family:var(--serif);font-size:2rem;color:var(--gold2);letter-spacing:0;text-transform:none}
-
+.stats{display:flex;gap:46px;flex-wrap:wrap;margin-top:64px;padding-top:28px;border-top:1px solid var(--line);max-width:560px}
+.stats div{font-size:.78rem;color:var(--muted)}.stats b{display:block;font-family:var(--serif);font-size:2.2rem;color:var(--gold2);line-height:1.1}
 /* marquee */
-.marquee{border-block:1px solid var(--line);background:var(--navy);padding:20px 0;overflow:hidden;white-space:nowrap}
-.marquee div{display:inline-block;animation:slide 38s linear infinite;font-family:var(--serif);font-size:1.5rem;font-style:italic;color:var(--gold2)}
-.marquee span{margin:0 28px;color:var(--gold3)}
-@keyframes slide{to{transform:translateX(-50%)}}
-
-/* split */
-.split{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
-.frame{position:relative;border-radius:6px}
-.frame::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--gold);border-radius:6px;z-index:0}
-.frame img{position:relative;z-index:1;border-radius:6px;box-shadow:0 40px 80px -30px #000}
-.quote{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--gold2);border-left:2px solid var(--gold);padding-left:22px;margin:30px 0}
-
+.marquee{border-block:1px solid var(--line);background:var(--navy);padding:22px 0;overflow:hidden;white-space:nowrap}
+.marquee div{display:inline-block;animation:sl 40s linear infinite;font-family:var(--serif);font-size:1.6rem;font-style:italic;color:var(--gold2)}
+.marquee span{margin:0 28px;color:var(--gold3)}@keyframes sl{to{transform:translateX(-50%)}}
+/* split + arch */
+.split{display:grid;grid-template-columns:1fr 1.05fr;gap:80px;align-items:center}
+.arch{position:relative;border-radius:400px 400px 4px 4px;overflow:hidden;border:1px solid var(--gold);padding:10px;background:var(--ink)}
+.arch img{border-radius:390px 390px 2px 2px;width:100%;aspect-ratio:3/4;object-fit:cover}
+.arch::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 120px rgba(4,10,25,.7);border-radius:inherit;pointer-events:none}
+.quote{font-family:var(--serif);font-style:italic;font-size:1.7rem;color:var(--gold2);border-left:1px solid var(--gold);padding-left:24px;margin:32px 0;line-height:1.35}
 /* moments */
-.moments{background:radial-gradient(circle at 50% 0,var(--navy2),var(--navy3) 70%)}
-.grid-moments{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:60px}
-.card{border:1px solid var(--line);border-radius:14px;padding:34px 26px;background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));transition:.4s;position:relative;overflow:hidden}
-.card:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 30px 60px -30px rgba(217,178,95,.4)}
-.card .ic{font-size:2rem;margin-bottom:14px;filter:saturate(.8)}
-.card h3{font-size:1.45rem;color:var(--gold2);margin-bottom:8px}
-.card p{font-size:.88rem;color:var(--muted)}
-
+.moments{background:radial-gradient(ellipse at 50% 0,var(--navy2),var(--ink) 70%)}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:64px}
+.m{border:1px solid var(--line);border-radius:200px 200px 6px 6px;overflow:hidden;background:linear-gradient(180deg,rgba(217,178,95,.06),transparent);transition:.5s}
+.m:hover{border-color:var(--gold);transform:translateY(-8px);box-shadow:0 30px 70px -30px rgba(217,178,95,.45)}
+.m .ph{height:270px;background:radial-gradient(circle at 50% 70%,rgba(217,178,95,.38),transparent 65%)}
+.m .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:1s}.m:hover .ph img{transform:scale(1.06)}
+.m div.t{padding:20px 22px 26px;text-align:left}
+.m h3{font-size:1.5rem;color:var(--gold2)}.m p{font-size:.86rem;color:var(--muted)}
 /* steps */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:64px;counter-reset:s}
-.step{padding:38px 28px;border-top:1px solid var(--gold);background:linear-gradient(180deg,rgba(217,178,95,.07),transparent);counter-increment:s;position:relative}
-.step::before{content:"0" counter(s);font-family:var(--serif);font-size:3.6rem;color:rgba(217,178,95,.28);position:absolute;top:8px;right:20px;line-height:1}
-.step h3{font-size:1.5rem;margin-bottom:10px;color:var(--gold2)}
-.step p{font-size:.9rem;color:var(--muted)}
-
-/* gallery */
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
-.gallery figure{overflow:hidden;border-radius:8px;border:1px solid var(--line);position:relative;aspect-ratio:4/5}
-.gallery img{width:100%;height:100%;object-fit:cover;transition:1s}
-.gallery figure:hover img{transform:scale(1.07)}
-.gallery figcaption{position:absolute;inset:auto 0 0 0;padding:60px 20px 18px;background:linear-gradient(transparent,rgba(5,13,32,.95));font-family:var(--serif);font-size:1.25rem;color:var(--gold2)}
-
+.steps{display:grid;gap:14px;counter-reset:s}
+.step{padding:28px 28px 26px 92px;border-top:1px solid var(--line);position:relative;counter-increment:s}
+.step::before{content:"0" counter(s);font-family:var(--serif);font-size:3rem;color:var(--gold);position:absolute;left:18px;top:14px;line-height:1}
+.step h3{font-size:1.5rem;color:var(--gold2)}.step p{font-size:.9rem;color:var(--muted)}
+/* cinema gallery */
+.cinema{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:330px 330px;gap:16px;margin-top:60px}
+.cinema figure{position:relative;overflow:hidden;border:1px solid var(--line)}
+.cinema figure:first-child{grid-row:span 2}
+.cinema img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;transition:1.4s;filter:saturate(.9)}
+.cinema figure:hover img{transform:scale(1.06);filter:none}
+.cinema figcaption{position:absolute;inset:auto 0 0;padding:70px 24px 20px;background:linear-gradient(transparent,rgba(4,10,25,.96));text-align:left}
+.cinema figcaption b{font-family:var(--serif);font-size:1.5rem;color:var(--gold2);font-weight:600;display:block}
+.cinema figcaption small{color:var(--muted);font-size:.8rem}
 /* samples */
 .samples{background:var(--navy)}
-.sample-list{display:grid;gap:16px;margin-top:50px;max-width:820px;margin-inline:auto}
-.sample{display:flex;align-items:center;gap:20px;padding:20px 26px;border:1px solid var(--line);border-radius:60px;background:rgba(255,255,255,.03);transition:.3s}
-.sample:hover{border-color:var(--gold)}
-.play{width:54px;height:54px;border-radius:50%;border:0;background:linear-gradient(120deg,var(--gold3),var(--gold2));color:#1a1204;font-size:1.1rem;cursor:pointer;flex:none;transition:.3s}
-.play:hover{transform:scale(1.1)}
-.sample .meta{flex:1;min-width:0}
-.sample .meta b{font-family:var(--serif);font-size:1.3rem;color:var(--gold2);font-weight:600;display:block}
-.sample .meta small{color:var(--muted);font-size:.78rem;letter-spacing:.08em}
-.sample .track{height:4px;background:rgba(255,255,255,.12);border-radius:4px;margin-top:8px;overflow:hidden}
-.sample .track i{display:block;height:100%;width:0;background:var(--gold)}
-.note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:22px;font-style:italic}
-
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
-.chip{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:3px 11px;border:1px solid var(--line);border-radius:30px;color:var(--gold2)}
+.slist{display:grid;gap:14px;margin-top:50px;max-width:820px;margin-inline:auto;text-align:left}
+.sample{display:flex;align-items:center;gap:20px;padding:18px 26px;border:1px solid var(--line);border-radius:80px;background:rgba(255,255,255,.03);transition:.3s}
+.sample:hover,.sample.on{border-color:var(--gold);background:rgba(217,178,95,.07)}
 .sample.hidden{display:none}
-.sample .meta small{display:block}
-
+.play{width:54px;height:54px;border-radius:50%;border:0;background:linear-gradient(120deg,var(--gold3),var(--gold2));color:#1a1204;font-size:1.05rem;cursor:pointer;flex:none}
+.meta{flex:1;min-width:0}.meta b{font-family:var(--serif);font-size:1.35rem;color:var(--gold2);font-weight:600;display:block}
+.meta small{color:var(--muted);font-size:.78rem;display:block;margin-top:4px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{font-size:.66rem;letter-spacing:.12em;padding:2px 11px;border:1px solid var(--line);border-radius:30px;color:var(--gold2)}
+.track{height:3px;background:rgba(255,255,255,.12);margin-top:8px}.track i{display:block;height:100%;width:0;background:var(--gold)}
+.note{font-size:.8rem;color:var(--muted);margin-top:20px;font-style:italic}
 /* offer */
-.offer{background:linear-gradient(rgba(5,13,32,.88),rgba(5,13,32,.94)),url('post-9_studio.jpg') center/cover fixed}
-.pricebox{max-width:960px;margin:60px auto 0;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--gold);border-radius:20px;overflow:hidden;background:rgba(8,22,51,.85);backdrop-filter:blur(6px);box-shadow:0 50px 100px -40px #000}
-.pricebox .l{padding:50px 44px;text-align:center;background:linear-gradient(160deg,rgba(217,178,95,.14),transparent);border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}
-.price{font-family:var(--serif);font-size:clamp(3.2rem,7vw,4.8rem);font-weight:700;line-height:1}
-.price small{font-size:1.2rem;font-family:var(--sans);font-weight:400;color:var(--muted)}
-.pricebox .r{padding:46px 44px}
-.pricebox ul{list-style:none;display:grid;gap:14px}
-.pricebox li{padding-left:34px;position:relative;font-size:.94rem}
-.pricebox li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
-.anchor{color:var(--muted);font-size:.85rem;margin-top:14px}
-.anchor s{color:#8a93a8}
-
+.offer{background:linear-gradient(rgba(4,10,25,.86),rgba(4,10,25,.95)),url('b8fe793f-4633-4ca9-87c7-876a78704816.webp') center 70%/cover fixed}
+.pricebox{max-width:980px;margin:60px auto 0;display:grid;grid-template-columns:1fr 1.1fr;border:1px solid var(--gold);background:rgba(8,22,51,.82);backdrop-filter:blur(6px);box-shadow:0 60px 120px -40px #000;text-align:left}
+.pricebox .l{padding:56px 44px;text-align:center;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;background:linear-gradient(160deg,rgba(217,178,95,.14),transparent)}
+.price{font-family:var(--serif);font-size:clamp(3.4rem,7vw,5rem);font-weight:700;line-height:1}
+.pricebox .r{padding:50px 44px}.pricebox ul{list-style:none;display:grid;gap:14px}
+.pricebox li{padding-left:32px;position:relative;font-size:.94rem}.pricebox li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
 /* why */
-.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;margin-top:60px}
-.why div{padding:10px 8px}
-.why h3{font-size:1.5rem;color:var(--gold2);margin-bottom:8px}
-.why p{font-size:.92rem;color:var(--muted)}
-.why .n{font-family:var(--serif);font-size:2.4rem;color:var(--gold);line-height:1}
-
-/* order form */
-.order{background:radial-gradient(circle at 80% 10%,var(--navy2),var(--navy3) 65%)}
-.order-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
-form{border:1px solid var(--line);border-radius:18px;padding:40px;background:rgba(255,255,255,.03);display:grid;gap:18px}
-label{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:500;display:block;margin-bottom:6px}
-input,select,textarea{width:100%;background:rgba(5,13,32,.8);border:1px solid rgba(217,178,95,.3);border-radius:10px;padding:14px 16px;color:var(--ivory);font:inherit;font-weight:300;transition:.3s}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:34px;margin-top:60px;text-align:left}
+.why h3{font-size:1.45rem;color:var(--gold2);margin:10px 0 6px}.why p{font-size:.9rem;color:var(--muted)}.why i{font-style:normal;color:var(--gold);font-size:1.4rem}
+/* order */
+.order{background:radial-gradient(circle at 15% 30%,var(--navy2),var(--ink) 60%)}
+.ogrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.portrait{height:420px;margin:10px 0 -10px;background:radial-gradient(circle at 50% 65%,rgba(217,178,95,.35),transparent 62%)}
+.portrait img{height:100%;width:auto;margin:auto}
+form{border:1px solid var(--line);padding:42px;background:rgba(255,255,255,.03);display:grid;gap:18px}
+label{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:500;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;background:rgba(4,10,25,.8);border:1px solid rgba(217,178,95,.3);padding:14px 16px;color:var(--ivory);font:inherit;font-weight:300}
 input:focus,select:focus,textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,178,95,.15)}
-textarea{min-height:130px;resize:vertical}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.contact-line{display:flex;gap:16px;align-items:center;margin-top:26px;font-size:.95rem}
-.contact-line span{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);flex:none}
-.contact-line a:hover{color:var(--gold2)}
-
+textarea{min-height:130px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cl{display:flex;gap:16px;align-items:center;margin-top:18px}.cl span{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold)}
 /* faq */
-.faq{max-width:820px;margin:56px auto 0}
+.faq{max-width:820px;margin:56px auto 0;text-align:left}
 details{border-bottom:1px solid var(--line);padding:22px 4px}
 summary{cursor:pointer;font-family:var(--serif);font-size:1.4rem;color:var(--gold2);list-style:none;display:flex;justify-content:space-between;gap:20px}
-summary::after{content:"+";color:var(--gold);font-size:1.6rem;transition:.3s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{margin-top:14px;color:var(--muted);font-size:.95rem}
-
+summary::after{content:"+";color:var(--gold);transition:.3s}details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--muted);font-size:.95rem}
 /* final */
-.final{text-align:center;background:linear-gradient(rgba(5,13,32,.8),rgba(5,13,32,.95)),url('post-8_emosi-ibu.jpg') center/cover}
-.final h2{font-size:clamp(2.2rem,5.5vw,4.4rem);max-width:900px;margin:0 auto 24px}
-footer{padding:50px 0 36px;border-top:1px solid var(--line);background:var(--navy3);text-align:center;font-size:.8rem;color:var(--muted)}
-footer img{width:90px;margin:0 auto 16px;border-radius:12px}
-footer .socials{display:flex;gap:26px;justify-content:center;margin:18px 0;letter-spacing:.16em;text-transform:uppercase;font-size:.74rem}
-footer .socials a{color:var(--gold2)}
-
-/* floating wa */
-.wa{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,var(--gold3),var(--gold2));color:#1a1204;padding:14px 22px;border-radius:60px;font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 14px 40px -8px rgba(217,178,95,.7);animation:pulse 2.8s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(217,178,95,.55)}70%{box-shadow:0 0 0 20px rgba(217,178,95,0)}100%{box-shadow:0 0 0 0 rgba(217,178,95,0)}}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(34px);transition:1s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
-
-@media(max-width:900px){
-  section{padding:80px 0}
-  .split,.order-grid,.pricebox{grid-template-columns:1fr;gap:44px}
-  .pricebox{gap:0}.pricebox .l{border-right:0;border-bottom:1px solid var(--line)}
-  .gallery{grid-template-columns:1fr 1fr}
-  .links{position:fixed;inset:0 0 0 30%;background:var(--navy3);flex-direction:column;justify-content:center;gap:34px;transform:translateX(100%);transition:.4s;border-left:1px solid var(--line)}
-  .links.open{transform:none}
-  .burger{display:block;z-index:70}
-  .hero{background-position:70% center}
-  .row{grid-template-columns:1fr}
-  form{padding:26px}
-  .frame::before{display:none}
-  .offer{background-attachment:scroll}
-}
-@media(max-width:520px){.gallery{grid-template-columns:1fr}.wa span.t{display:none}.wa{padding:16px}}
+.final{text-align:center;min-height:90vh;display:flex;align-items:center;background:linear-gradient(rgba(4,10,25,.72),rgba(4,10,25,.95)),url('8658a3ed-20bb-4078-8422-ce094df57065.webp') center 30%/cover}
+.final h2{font-size:clamp(2.4rem,6vw,5rem);max-width:920px;margin:0 auto 24px}
+footer{padding:54px 0 40px;border-top:1px solid var(--line);text-align:center;font-size:.8rem;color:var(--muted)}
+footer img{width:80px;margin:0 auto 14px;border-radius:50%}
+.wa{position:fixed;right:22px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,var(--gold3),var(--gold2));color:#1a1204;padding:14px 22px;border-radius:60px;font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 14px 40px -8px rgba(217,178,95,.7)}
+.rv{opacity:0;transform:translateY(30px);transition:1.2s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:980px){.mgrid,.why{grid-template-columns:1fr 1fr}.cinema{grid-template-columns:1fr 1fr;grid-template-rows:300px 300px 300px}.cinema figure:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:900px){section{padding:90px 0}.split,.ogrid,.pricebox{grid-template-columns:1fr;gap:50px}.pricebox{gap:0}.pricebox .l{border-right:0;border-bottom:1px solid var(--line)}
+.links{position:fixed;inset:0 0 0 25%;background:var(--ink);flex-direction:column;justify-content:center;transform:translateX(100%);transition:.4s;border-left:1px solid var(--line)}.links.open{transform:none}
+.burger{display:block;z-index:70}.hero .bg{background-position:62% 30%}.row{grid-template-columns:1fr}form{padding:26px}.offer{background-attachment:scroll}.portrait{height:320px}}
+@media(max-width:560px){.mgrid,.why,.cinema{grid-template-columns:1fr}.cinema figure:first-child{grid-column:auto}.cinema{grid-template-rows:none;grid-auto-rows:340px}.wa .t{display:none}.wa{padding:16px}.stats{gap:26px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-
-<nav id="nav">
-  <div class="wrap nav-in">
-    <a href="#top" class="brand"><img src="NadaKado_Logo_Tone_Match%20(1).jpg" alt="Logo NadaKado"><span class="gold-text">NadaKado</span></a>
-    <div class="links" id="links">
-      <a href="#momen">Momen</a>
-      <a href="#cara">Cara Pesan</a>
-      <a href="#contoh">Dengarkan</a>
-      <a href="#harga">Harga</a>
-      <a href="#faq">FAQ</a>
-      <a href="#pesan" class="btn btn-gold" style="padding:12px 24px">Pesan Sekarang</a>
-    </div>
-    <button class="burger" id="burger" aria-label="Menu">☰</button>
-  </div>
-</nav>
+<nav id="nav"><div class="wrap nav-in">
+  <a href="#top" class="brand"><img src="NadaKado_Logo_Tone_Match%20(1).jpg" alt="Logo NadaKado"><span class="g">NadaKado</span></a>
+  <div class="links" id="links"><a href="#momen">Momen</a><a href="#cara">Cara Pesan</a><a href="#contoh">Dengarkan</a><a href="#harga">Harga</a><a href="#faq">FAQ</a><a href="#pesan" class="btn btn-gold" style="padding:12px 24px">Pesan Sekarang</a></div>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+</div></nav>
 
 <header class="hero" id="top">
-  <div class="wrap">
-    <div style="max-width:700px">
-      <div class="bars" aria-hidden="true" id="bars"></div>
-      <div class="eyebrow">Lagu Custom untuk Momen Spesial</div>
-      <h1><span class="gold-text">Kado Terindah</span><br>yang Bisa Didengar.</h1>
-      <p class="lead">Bunga layu, barang terlupa. Tapi sebuah lagu dengan namanya, ceritanya, dan kenangan kalian berdua akan diputar ulang seumur hidup. Kami ciptakan lagunya. Kamu yang menghadiahkannya.</p>
-      <div class="hero-cta">
-        <a href="#pesan" class="btn btn-gold">Pesan Lagu Custom ✦</a>
-        <a href="#contoh" class="btn btn-ghost">▶ Dengarkan Contoh</a>
-      </div>
-      <div class="hero-badges">
-        <div><b>Rp 100rb</b>per lagu</div>
-        <div><b>3×</b>revisi gratis</div>
-        <div><b>100%</b>nama &amp; cerita kamu</div>
-      </div>
-    </div>
-  </div>
+  <div class="bg"></div><div class="lb t"></div><div class="lb b"></div>
+  <div class="wrap"><div style="max-width:720px">
+    <div class="bars" aria-hidden="true" id="bars"></div>
+    <div class="kicker">Lagu custom untuk momen spesial</div>
+    <h1><span class="g">Kado terindah</span><br>yang bisa didengar.</h1>
+    <p class="lead">Bunga layu, barang terlupa. Tapi lagu dengan namanya, ceritanya, dan kenangan kalian akan diputar ulang seumur hidup. Kami ciptakan lagunya. Kamu yang menghadiahkannya.</p>
+    <div class="hero-cta"><a href="#pesan" class="btn btn-gold">Pesan lagu custom ✦</a><a href="#contoh" class="btn btn-ghost">▶ Dengarkan contoh</a></div>
+    <div class="stats"><div><b>Rp 100rb</b>per lagu</div><div><b>3×</b>revisi gratis</div><div><b>1 dari 1</b>hanya untuknya</div></div>
+  </div></div>
 </header>
 
 <div class="marquee" aria-hidden="true"><div>
-  Ulang Tahun <span>✦</span> Anniversary <span>✦</span> Wisuda <span>✦</span> Wedding <span>✦</span> Kelahiran <span>✦</span> Valentine <span>✦</span> Hari Ibu &amp; Ayah <span>✦</span> Cepat Sembuh <span>✦</span> Kangen <span>✦</span> Permintaan Maaf <span>✦</span> Terima Kasih <span>✦</span>
-  Ulang Tahun <span>✦</span> Anniversary <span>✦</span> Wisuda <span>✦</span> Wedding <span>✦</span> Kelahiran <span>✦</span> Valentine <span>✦</span> Hari Ibu &amp; Ayah <span>✦</span> Cepat Sembuh <span>✦</span> Kangen <span>✦</span> Permintaan Maaf <span>✦</span> Terima Kasih <span>✦</span>
+Ulang Tahun <span>✦</span> Anniversary <span>✦</span> Wisuda <span>✦</span> Wedding <span>✦</span> Kelahiran <span>✦</span> Valentine <span>✦</span> Hari Ibu &amp; Ayah <span>✦</span> Cepat Sembuh <span>✦</span> Kangen <span>✦</span> Permintaan Maaf <span>✦</span> Terima Kasih <span>✦</span>
+Ulang Tahun <span>✦</span> Anniversary <span>✦</span> Wisuda <span>✦</span> Wedding <span>✦</span> Kelahiran <span>✦</span> Valentine <span>✦</span> Hari Ibu &amp; Ayah <span>✦</span> Cepat Sembuh <span>✦</span> Kangen <span>✦</span> Permintaan Maaf <span>✦</span> Terima Kasih <span>✦</span>
 </div></div>
 
-<!-- EMOSI -->
-<section>
-  <div class="wrap split">
-    <div class="frame rv"><img src="post-8_emosi-ibu.jpg" alt="Seorang ibu terharu mendengar lagu dari anaknya" loading="lazy"></div>
-    <div class="rv d1">
-      <div class="eyebrow">Mengapa Lagu?</div>
-      <h2>Ada kata yang tak sanggup diucapkan.<br><span class="gold-text">Tapi bisa dinyanyikan.</span></h2>
-      <p class="lead" style="margin-top:22px">Kita orang Indonesia sering menyimpan rasa sayang di dalam hati. Malu mengucapkan, segan mengungkapkan, atau terhalang jarak dan kesibukan. Musik adalah bahasa yang melewati rasa canggung itu dan langsung menyentuh hati.</p>
-      <div class="quote">“Aku sayang Ibu” mudah dilupakan.<br>Tapi lagu tentang Ibu? Diputar berulang kali.</div>
-      <p class="lead">Itulah mengapa NadaKado ada: menerjemahkan perasaanmu menjadi karya yang <b style="color:var(--gold2);font-weight:500">hanya ada satu di dunia</b>, dibuat khusus untuk satu orang yang paling berarti bagimu.</p>
+<section><div class="wrap split">
+  <div class="arch rv"><img src="82e697a6-53fd-4cbf-99ea-197310882799.webp" alt="Ibu terharu mendengar lagu dari anaknya saat makan malam" loading="lazy"></div>
+  <div class="rv">
+    <div class="kicker">Mengapa lagu?</div>
+    <h2>Ada kata yang tak sanggup diucapkan. <span class="g">Tapi bisa dinyanyikan.</span></h2>
+    <p class="lead" style="margin-top:22px">Kita sering menyimpan rasa sayang di dalam hati. Malu mengucapkan, segan mengungkapkan, atau terhalang jarak dan kesibukan. Musik melewati rasa canggung itu dan langsung menyentuh hati.</p>
+    <div class="quote">“Aku sayang Ibu” mudah dilupakan.<br>Tapi lagu tentang Ibu? Diputar berulang kali.</div>
+    <p class="lead">NadaKado menerjemahkan perasaanmu menjadi karya yang <b style="color:var(--gold2);font-weight:500">hanya ada satu di dunia</b>, untuk satu orang yang paling berarti bagimu.</p>
+  </div>
+</div></section>
+
+<section class="moments" id="momen"><div class="wrap c">
+  <div class="kicker rv">Setiap momen layak punya lagu</div>
+  <h2 class="rv">Untuk siapa kado ini <span class="g">kamu siapkan?</span></h2>
+  <div class="mgrid">
+    <div class="m rv"><div class="ph"><img src="b8fe793f-4633-4ca9-87c7-876a78704816.webp" alt="Kejutan ulang tahun dengan lagu custom" loading="lazy"></div><div class="t"><h3>Ulang Tahun</h3><p>Bukan sekadar “HBD”. Lagu dengan nama dan sifat khasnya.</p></div></div>
+    <div class="m rv"><div class="ph"><img src="4ed3726d-fd4e-496a-a094-d65d61cf9430.webp" alt="Pasangan merayakan anniversary" loading="lazy"></div><div class="t"><h3>Anniversary</h3><p>Perjalanan cinta kalian, dinyanyikan.</p></div></div>
+    <div class="m rv"><div class="ph"><img src="460362b0-4f45-4808-85b3-8300029421b2.webp" alt="Wisudawati menangis haru bersama orang tua" loading="lazy"></div><div class="t"><h3>Wisuda</h3><p>Apresiasi untuk perjuangan bertahun-tahun.</p></div></div>
+    <div class="m rv"><div class="ph"><img src="1c91884c-e134-40bc-9056-f6dcccea6439.webp" alt="Ibu terharu bersama kedua anaknya" loading="lazy"></div><div class="t"><h3>Hari Ibu &amp; Ayah</h3><p>Terima kasih yang tersimpan, akhirnya terucap.</p></div></div>
+    <div class="m rv"><div class="ph"><img src="e0b02d25-5b6a-4b0b-a982-c73bf09491de.webp" alt="Pasangan mendengarkan lagu bersama" loading="lazy"></div><div class="t"><h3>Valentine &amp; Wedding</h3><p>Ungkapan cinta yang tak akan ada duanya.</p></div></div>
+    <div class="m rv"><div class="ph"><img src="8e38da6d-3ef0-4a70-a064-9b960957112d.webp" alt="Anak memeluk ibunya yang terharu" loading="lazy"></div><div class="t"><h3>Terima Kasih &amp; Maaf</h3><p>Kata yang lama tertahan, kini sampai.</p></div></div>
+    <div class="m rv"><div class="ph"><img src="2977aa4f-c41a-4ace-bc6f-9694637f020f.webp" alt="Perempuan profesional terharu mendengar lagu" loading="lazy"></div><div class="t"><h3>Pencapaian &amp; Karier</h3><p>Rayakan promosi, kelulusan, atau langkah besar.</p></div></div>
+    <div class="m rv"><div class="ph"><img src="039ec261-3cbc-4f76-b392-2fbeee4f3b1c.webp" alt="Perempuan tersenyum mendengar lagu lewat earphone" loading="lazy"></div><div class="t"><h3>Kangen &amp; Cepat Sembuh</h3><p>Pelukan lewat nada untuk yang jauh atau sakit.</p></div></div>
+  </div>
+</div></section>
+
+<section id="cara"><div class="wrap split">
+  <div class="rv"><img src="post-2_cara-kerja.jpg" alt="Alur kerja NadaKado dalam empat langkah" loading="lazy" style="border:1px solid var(--line)"></div>
+  <div class="rv">
+    <div class="kicker">Cara pesan</div>
+    <h2 style="margin-bottom:34px">Empat langkah menuju <span class="g">air mata bahagia.</span></h2>
+    <div class="steps">
+      <div class="step"><h3>Ceritakan momenmu</h3><p>Isi formulir atau chat WhatsApp: siapa penerimanya, momen apa, kenangan yang ingin disebut, dan genre favoritmu.</p></div>
+      <div class="step"><h3>Konfirmasi &amp; bayar</h3><p>Kami konfirmasi detail, lalu kamu membayar Rp 100.000. Produksi dimulai setelah pembayaran diterima.</p></div>
+      <div class="step"><h3>Kami ciptakan lagunya</h3><p>Lirik ditulis dari ceritamu, musik dibuat dan dikurasi dengan teliti.</p></div>
+      <div class="step"><h3>Revisi &amp; hadiahkan</h3><p>Revisi hingga 3 kali. Setelah final, kirim ke orang tersayangmu.</p></div>
     </div>
   </div>
-</section>
+</div></section>
 
-<!-- MOMEN -->
-<section class="moments" id="momen">
-  <div class="wrap center">
-    <div class="eyebrow rv">Setiap Momen Layak Punya Lagu</div>
-    <h2 class="rv d1">Untuk siapa kado ini <span class="gold-text">kamu siapkan?</span></h2>
-    <p class="lead rv d2" style="margin-top:18px">Dari perayaan paling bahagia sampai saat-saat paling sunyi, lagumu hadir tepat ketika kata-kata tak cukup.</p>
-    <div class="grid-moments">
-      <div class="card rv"><div class="ic">🎂</div><h3>Ulang Tahun</h3><p>Ucapan yang tidak sekadar “HBD”. Lagu dengan nama dan sifat khasnya.</p></div>
-      <div class="card rv d1"><div class="ic">💍</div><h3>Anniversary</h3><p>Rayakan perjalanan cinta kalian lewat kisah yang dinyanyikan.</p></div>
-      <div class="card rv d2"><div class="ic">🎓</div><h3>Wisuda</h3><p>Apresiasi untuk perjuangan bertahun-tahun, dari orang tua atau sahabat.</p></div>
-      <div class="card rv"><div class="ic">💐</div><h3>Wedding</h3><p>Lagu untuk sepasang pengantin, hadiah yang tak akan ada duanya.</p></div>
-      <div class="card rv d1"><div class="ic">👶</div><h3>Kelahiran</h3><p>Lagu pengantar tidur dengan nama si kecil, sejak hari pertamanya.</p></div>
-      <div class="card rv d2"><div class="ic">🌹</div><h3>Valentine</h3><p>Ungkapkan cinta dengan cara yang paling romantis dan berkesan.</p></div>
-      <div class="card rv"><div class="ic">🤍</div><h3>Hari Ibu &amp; Ayah</h3><p>Terima kasih yang selama ini tersimpan, akhirnya terucap.</p></div>
-      <div class="card rv d1"><div class="ic">🕊️</div><h3>Cepat Sembuh &amp; Kangen</h3><p>Pelukan lewat nada untuk yang sedang sakit atau jauh di perantauan.</p></div>
-    </div>
-  </div>
-</section>
+<section class="samples" id="contoh"><div class="wrap c">
+  <div class="kicker rv">Dengarkan sendiri</div>
+  <h2 class="rv">Rasakan <span class="g">kualitasnya.</span></h2>
+  <p class="lead rv" style="margin-top:16px">Gunakan earphone untuk pengalaman terbaik.</p>
+  <div class="slist" id="sampleList"></div>
+  <div style="margin-top:34px"><button class="btn btn-ghost" id="moreBtn" type="button">Tampilkan semua lagu ↓</button></div>
+  <p class="note" id="audioNote"></p>
+</div></section>
 
-<!-- CARA KERJA -->
-<section id="cara">
-  <div class="wrap">
-    <div class="center">
-      <div class="eyebrow rv">Mudah &amp; Elegan</div>
-      <h2 class="rv d1">Empat langkah menuju <span class="gold-text">air mata bahagia.</span></h2>
-    </div>
-    <div class="split" style="margin-top:64px">
-      <div class="frame rv"><img src="post-2_cara-kerja.jpg" alt="Alur kerja NadaKado dalam empat langkah" loading="lazy"></div>
-      <div class="rv d1">
-        <div class="steps" style="grid-template-columns:1fr;margin-top:0;gap:16px">
-          <div class="step"><h3>Ceritakan Momenmu</h3><p>Isi formulir singkat atau chat WhatsApp: siapa penerimanya, momen apa, kenangan apa yang ingin disebut, dan genre yang kamu suka.</p></div>
-          <div class="step"><h3>Konfirmasi &amp; Pembayaran</h3><p>Kami konfirmasi detail pesanan, lalu kamu melakukan pembayaran Rp 100.000. Produksi dimulai setelah pembayaran diterima.</p></div>
-          <div class="step"><h3>Kami Ciptakan Lagunya</h3><p>Lirik ditulis dari ceritamu, musik dibuat dan dikurasi dengan teliti. Hasil dikirim untuk kamu dengarkan dan setujui.</p></div>
-          <div class="step"><h3>Revisi &amp; Hadiahkan</h3><p>Ada yang kurang pas? Revisi hingga 3 kali. Setelah final, kirim langsung ke orang tersayangmu.</p></div>
-        </div>
-      </div>
-    </div>
+<section><div class="wrap c">
+  <div class="kicker rv">Momen yang kami abadikan</div>
+  <h2 class="rv">Bukan sekadar lagu. <span class="g">Ini kenangan.</span></h2>
+  <div class="cinema">
+    <figure class="rv"><img src="867237cf-e64d-425a-9031-5d080dc3e550.webp" alt="Wisudawati menangis haru di depan gedung kampus" loading="lazy"><figcaption><b>Wisuda</b><small>Lagu dari Ayah dan Ibu, diputar di hari kelulusan</small></figcaption></figure>
+    <figure class="rv"><img src="bd871447-cbcc-4a0c-b69e-06712c07b0f7.webp" alt="Pasangan makan malam anniversary" loading="lazy"><figcaption><b>Anniversary</b><small>Makan malam yang berubah jadi kenangan</small></figcaption></figure>
+    <figure class="rv"><img src="2962b4e3-0044-4922-ae8e-a8c949e3b965.webp" alt="Perempuan di kantor terharu mendengar lagu" loading="lazy"><figcaption><b>Kejutan di kantor</b><small>Di tengah hari sibuk, ia berhenti sejenak</small></figcaption></figure>
+    <figure class="rv"><img src="755538ad-9458-4584-bf79-c3ea8800d9a4.webp" alt="Perempuan di ruang keluarga mendengar lagu" loading="lazy"><figcaption><b>Kangen</b><small>Jauh di perantauan, dekat di hati</small></figcaption></figure>
+    <figure class="rv"><img src="8658a3ed-20bb-4078-8422-ce094df57065.webp" alt="Ibu terharu di makan malam ulang tahun" loading="lazy"><figcaption><b>Ulang tahun Ibu</b><small>Air mata yang paling indah</small></figcaption></figure>
   </div>
-</section>
+</div></section>
 
-<!-- CONTOH AUDIO -->
-<section class="samples" id="contoh">
-  <div class="wrap center">
-    <div class="eyebrow rv">Dengarkan Sendiri</div>
-    <h2 class="rv d1">Rasakan <span class="gold-text">kualitasnya.</span></h2>
-    <p class="lead rv d2" style="margin-top:18px">Putar contoh lagu di bawah ini. Gunakan earphone untuk pengalaman terbaik.</p>
-    <div class="sample-list" id="sampleList"></div>
-    <div style="margin-top:34px"><button class="btn btn-ghost" id="moreBtn" type="button">Tampilkan Semua Lagu ↓</button></div>
-    <p class="note" id="audioNote"></p>
+<section class="offer" id="harga"><div class="wrap c">
+  <div class="kicker rv">Investasi kecil, kenangan seumur hidup</div>
+  <h2 class="rv">Satu lagu. <span class="g">Satu harga.</span> Tanpa kejutan.</h2>
+  <div class="pricebox rv">
+    <div class="l"><div class="price g">Rp 100.000</div><div style="color:var(--muted);margin-top:8px">per lagu</div>
+      <p style="color:var(--muted);font-size:.86rem;margin-top:14px">Lebih murah dari satu buket bunga, tapi dikenang jauh lebih lama.</p>
+      <div style="margin-top:28px"><a href="#pesan" class="btn btn-gold">Pesan sekarang</a></div></div>
+    <div class="r"><ul>
+      <li>Lagu custom dengan nama, cerita &amp; momen pilihanmu</li><li>Lirik ditulis personal, bukan template</li>
+      <li><b style="color:var(--gold2);font-weight:500">Revisi hingga 3 kali</b> sampai benar-benar puas</li>
+      <li>Pilihan genre &amp; mood (pop, akustik, RnB, dll.)</li><li>File audio MP3 kualitas tinggi</li>
+      <li>Konsultasi &amp; pendampingan via WhatsApp</li><li>Siap dikirim sebagai kado digital</li></ul></div>
   </div>
-</section>
+</div></section>
 
-<!-- GALERI -->
-<section>
-  <div class="wrap center">
-    <div class="eyebrow rv">Momen yang Kami Abadikan</div>
-    <h2 class="rv d1">Bukan sekadar lagu. <span class="gold-text">Ini kenangan.</span></h2>
-    <div class="gallery">
-      <figure class="rv"><img src="post-4_anniversary.jpg" alt="Pasangan merayakan anniversary dengan lagu custom" loading="lazy"><figcaption>Anniversary</figcaption></figure>
-      <figure class="rv d1"><img src="post-6_wisuda.jpg" alt="Wisudawati menerima hadiah lagu custom" loading="lazy"><figcaption>Wisuda</figcaption></figure>
-      <figure class="rv d2"><img src="post-3_kado.jpg" alt="Kotak kado NadaKado dengan pita emas" loading="lazy"><figcaption>Kado Digital Premium</figcaption></figure>
-    </div>
+<section><div class="wrap c">
+  <div class="kicker rv">Janji kami</div>
+  <h2 class="rv">Dirancang dengan <span class="g">sepenuh hati.</span></h2>
+  <div class="why">
+    <div class="rv"><i>✦</i><h3>Benar-benar personal</h3><p>Nama, kebiasaan, dan kenangan kalian menjadi lirik.</p></div>
+    <div class="rv"><i>✦</i><h3>Dikurasi manusia</h3><p>AI mempercepat penciptaan, seleksi akhir tetap dari kami agar layak dihadiahkan.</p></div>
+    <div class="rv"><i>✦</i><h3>Revisi hingga 3×</h3><p>Lirik atau pelafalan nama belum pas? Kami perbaiki.</p></div>
+    <div class="rv"><i>✦</i><h3>Privasi terjaga</h3><p>Ceritamu hanya dipakai untuk lagumu, tidak dipublikasikan tanpa izin.</p></div>
   </div>
-</section>
+</div></section>
 
-<!-- PENAWARAN -->
-<section class="offer" id="harga">
-  <div class="wrap center">
-    <div class="eyebrow rv">Investasi Kecil, Kenangan Seumur Hidup</div>
-    <h2 class="rv d1">Satu lagu. <span class="gold-text">Satu harga.</span> Tanpa kejutan.</h2>
-    <div class="pricebox rv d2">
-      <div class="l">
-        <div class="price gold-text">Rp 100.000</div>
-        <div style="color:var(--muted);margin-top:6px;letter-spacing:.2em;font-size:.8rem;text-transform:uppercase">per lagu</div>
-        <p class="anchor">Lebih murah dari satu buket bunga, tapi dikenang jauh lebih lama.</p>
-        <div style="margin-top:28px"><a href="#pesan" class="btn btn-gold">Pesan Sekarang</a></div>
-      </div>
-      <div class="r" style="text-align:left">
-        <ul>
-          <li>Lagu custom dengan nama, cerita &amp; momen pilihanmu</li>
-          <li>Lirik ditulis personal, bukan template</li>
-          <li><b style="color:var(--gold2);font-weight:500">Revisi hingga 3 kali</b> sampai kamu benar-benar puas</li>
-          <li>Pilihan genre &amp; mood (pop, akustik, RnB, dll.)</li>
-          <li>File audio MP3 kualitas tinggi</li>
-          <li>Konsultasi &amp; pendampingan via WhatsApp</li>
-          <li>Siap dikirim sebagai kado digital</li>
-        </ul>
-      </div>
-    </div>
-    <img class="rv" src="post-7_penawaran.jpg" alt="Penawaran Kado Lagu Spesial NadaKado Rp 100.000 per lagu" loading="lazy" style="max-width:420px;margin:60px auto 0;border-radius:14px;border:1px solid var(--line)">
+<section class="order" id="pesan"><div class="wrap ogrid">
+  <div class="rv">
+    <div class="kicker">Mulai sekarang</div>
+    <h2>Ceritakan, <span class="g">kami yang menyanyikan.</span></h2>
+    <p class="lead" style="margin-top:20px">Setelah formulir dikirim, WhatsApp terbuka dengan pesan yang sudah tersusun rapi. Tinggal tekan kirim.</p>
+    <div class="portrait"><img src="e0b02d25-5b6a-4b0b-a982-c73bf09491de.webp" alt="" loading="lazy"></div>
+    <div class="cl"><span>☎</span><div><small style="color:var(--muted)">WhatsApp</small><br><a href="https://wa.me/6289656684852" target="_blank" rel="noopener">0896 5668 4852</a></div></div>
+    <div class="cl"><span>◎</span><div><small style="color:var(--muted)">Instagram</small><br><a href="https://instagram.com/nada.kado" target="_blank" rel="noopener">@nada.kado</a></div></div>
   </div>
-</section>
+  <form id="orderForm" class="rv">
+    <div class="row"><div><label for="nama">Nama kamu</label><input id="nama" required placeholder="mis. Rian"></div><div><label for="penerima">Nama penerima</label><input id="penerima" required placeholder="mis. Sarah"></div></div>
+    <div class="row"><div><label for="momen_s">Momen</label><select id="momen_s" required><option value="">Pilih momen…</option><option>Ulang Tahun</option><option>Anniversary</option><option>Wisuda</option><option>Wedding</option><option>Kelahiran</option><option>Valentine</option><option>Hari Ibu / Hari Ayah</option><option>Cepat Sembuh</option><option>Kangen / Jarak Jauh</option><option>Permintaan Maaf</option><option>Terima Kasih</option><option>Lainnya</option></select></div>
+      <div><label for="genre">Genre &amp; mood</label><select id="genre"><option>Pop Romantis</option><option>Akustik Hangat</option><option>Ballad Emosional</option><option>Ceria / Upbeat</option><option>RnB Smooth</option><option>Serahkan ke NadaKado</option></select></div></div>
+    <div class="row"><div><label for="bahasa">Bahasa lirik</label><select id="bahasa"><option>Indonesia</option><option>Inggris</option><option>Campuran</option><option>Lainnya (sebutkan di cerita)</option></select></div><div><label for="tgl">Dibutuhkan tanggal</label><input id="tgl" type="date"></div></div>
+    <div><label for="cerita">Cerita &amp; hal yang ingin disebut</label><textarea id="cerita" required placeholder="Sifatnya, kenangan kalian, hobi, panggilan sayang, kalimat khas, atau pesan yang ingin disampaikan…"></textarea></div>
+    <div><label for="lafal">Pelafalan nama (opsional)</label><input id="lafal" placeholder="mis. Sarah dibaca “Sa-rah”"></div>
+    <button class="btn btn-gold" type="submit" style="justify-content:center">Kirim via WhatsApp ✦</button>
+    <p style="font-size:.76rem;color:var(--muted);text-align:center">Dengan memesan, kamu menyetujui <a href="#faq" style="color:var(--gold2);text-decoration:underline">ketentuan</a> di bawah.</p>
+  </form>
+</div></section>
 
-<!-- KENAPA -->
-<section>
-  <div class="wrap center">
-    <div class="eyebrow rv">Janji Kami</div>
-    <h2 class="rv d1">Dirancang dengan <span class="gold-text">sepenuh hati.</span></h2>
-    <div class="why">
-      <div class="rv"><div class="n gold-text">01</div><h3>Benar-benar Personal</h3><p>Setiap lagu ditulis dari ceritamu. Nama, kebiasaan, dan kenangan kalian menjadi lirik.</p></div>
-      <div class="rv d1"><div class="n gold-text">02</div><h3>Dikurasi Manusia</h3><p>Teknologi AI mempercepat penciptaan, tetapi sentuhan dan seleksi akhir tetap dari kami agar hasilnya layak dihadiahkan.</p></div>
-      <div class="rv d2"><div class="n gold-text">03</div><h3>Revisi Hingga 3×</h3><p>Lirik atau pelafalan nama belum pas? Kami perbaiki sampai kamu tenang menghadiahkannya.</p></div>
-      <div class="rv"><div class="n gold-text">04</div><h3>Privasi Terjaga</h3><p>Cerita dan data pribadimu hanya digunakan untuk membuat lagu pesananmu dan tidak dipublikasikan tanpa izin.</p></div>
-    </div>
+<section id="faq"><div class="wrap c">
+  <div class="kicker rv">Pertanyaan &amp; ketentuan</div>
+  <h2 class="rv">Semua yang perlu <span class="g">kamu ketahui.</span></h2>
+  <div class="faq">
+    <details open><summary>Berapa harga dan apa yang termasuk?</summary><p>Rp 100.000 per lagu, sudah termasuk lirik personal, file MP3, dan revisi hingga 3 kali.</p></details>
+    <details><summary>Bagaimana sistem revisi?</summary><p>Setelah versi pertama, kamu bisa minta perbaikan hingga 3 kali: lirik, detail cerita, atau pelafalan nama. Kumpulkan satu putaran revisi dalam satu pesan. Perubahan total konsep atau genre dihitung sebagai pesanan baru.</p></details>
+    <details><summary>Berapa lama pengerjaannya?</summary><p>1–3 hari kerja setelah pembayaran dan cerita lengkap kami terima. Untuk kebutuhan mendesak, hubungi kami dulu lewat WhatsApp.</p></details>
+    <details><summary>Bagaimana pembayaran dan pengiriman?</summary><p>Bayar di awal via transfer bank atau e-wallet; detail rekening dikirim lewat WhatsApp. Lagu dikirim lewat WhatsApp atau tautan unduhan pribadi.</p></details>
+    <details><summary>Apakah ada pengembalian dana?</summary><p>Dana tidak dapat dikembalikan setelah produksi dimulai. Jika belum diproduksi, atau ada kendala teknis dari pihak kami yang tak bisa diselesaikan lewat revisi, kami upayakan solusi yang adil.</p></details>
+    <details><summary>Apakah lagu ini dibuat dengan AI?</summary><p>Ya. Musik dibuat dengan bantuan AI generatif dan dikurasi langsung oleh kami. Kami terbuka soal ini supaya kamu tahu persis apa yang kamu hadiahkan.</p></details>
+    <details><summary>Boleh dipakai untuk apa saja?</summary><p>Untuk penggunaan personal: hadiah, acara pribadi, atau media sosialmu sendiri. Penggunaan komersial memerlukan persetujuan tertulis NadaKado.</p></details>
+    <details><summary>Apakah ceritaku aman?</summary><p>Ceritamu hanya digunakan untuk membuat lagu pesananmu. Contoh lagu di situs ini dipublikasikan dengan izin pemesan.</p></details>
   </div>
-  <div class="wrap center" style="margin-top:70px">
-    <div class="split" style="grid-template-columns:1fr 1fr">
-      <div class="frame rv"><img src="post-9_studio.jpg" alt="Studio produksi NadaKado" loading="lazy"></div>
-      <div class="rv d1" style="text-align:left">
-        <div class="eyebrow">Di Balik Layar</div>
-        <h2 style="font-size:clamp(1.8rem,3.6vw,2.8rem)">Dibuat dengan teliti, <span class="gold-text">dikirim dengan cinta.</span></h2>
-        <p class="lead" style="margin-top:18px">Dari studio kami, setiap lagu melewati proses penulisan lirik, pembuatan musik, dan pengecekan akhir, termasuk memastikan nama penerima terdengar tepat sebelum sampai ke tanganmu.</p>
-      </div>
-    </div>
-  </div>
-</section>
+</div></section>
 
-<!-- FORM PESAN -->
-<section class="order" id="pesan">
-  <div class="wrap order-grid">
-    <div class="rv">
-      <div class="eyebrow">Mulai Sekarang</div>
-      <h2>Ceritakan, <span class="gold-text">kami yang menyanyikan.</span></h2>
-      <p class="lead" style="margin-top:20px">Isi formulir ini. Setelah dikirim, WhatsApp akan terbuka dengan pesan yang sudah tersusun rapi. Tinggal tekan kirim, dan kami segera membalas.</p>
-      <div class="contact-line"><span>☎</span><div><small style="color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-size:.68rem">WhatsApp</small><br><a href="https://wa.me/6289656684852" target="_blank" rel="noopener">0896 5668 4852</a></div></div>
-      <div class="contact-line"><span>◎</span><div><small style="color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-size:.68rem">Instagram</small><br><a href="https://instagram.com/nada.kado" target="_blank" rel="noopener">@nada.kado</a></div></div>
-      <div class="quote" style="margin-top:40px;font-size:1.35rem">Semakin detail ceritamu, semakin menyentuh lagunya.</div>
-    </div>
-    <form id="orderForm" class="rv d1">
-      <div class="row">
-        <div><label for="nama">Nama Kamu</label><input id="nama" required placeholder="mis. Rian"></div>
-        <div><label for="penerima">Nama Penerima</label><input id="penerima" required placeholder="mis. Sarah"></div>
-      </div>
-      <div class="row">
-        <div><label for="momen">Momen</label>
-          <select id="momen_s" required>
-            <option value="">Pilih momen…</option>
-            <option>Ulang Tahun</option><option>Anniversary</option><option>Wisuda</option><option>Wedding</option>
-            <option>Kelahiran</option><option>Valentine</option><option>Hari Ibu / Hari Ayah</option>
-            <option>Cepat Sembuh</option><option>Kangen / Jarak Jauh</option><option>Permintaan Maaf</option>
-            <option>Terima Kasih</option><option>Lainnya</option>
-          </select></div>
-        <div><label for="genre">Genre &amp; Mood</label>
-          <select id="genre">
-            <option>Pop Romantis</option><option>Akustik Hangat</option><option>Ballad Emosional</option>
-            <option>Ceria / Upbeat</option><option>RnB Smooth</option><option>Serahkan ke NadaKado</option>
-          </select></div>
-      </div>
-      <div class="row">
-        <div><label for="bahasa">Bahasa Lirik</label>
-          <select id="bahasa"><option>Indonesia</option><option>Inggris</option><option>Campuran</option><option>Lainnya (sebutkan di cerita)</option></select></div>
-        <div><label for="tgl">Dibutuhkan Tanggal</label><input id="tgl" type="date"></div>
-      </div>
-      <div><label for="cerita">Cerita &amp; Hal yang Ingin Disebut</label>
-        <textarea id="cerita" required placeholder="Ceritakan sifatnya, kenangan kalian, hobi, panggilan sayang, kalimat khas, atau pesan yang ingin disampaikan…"></textarea></div>
-      <div><label for="lafal">Pelafalan Nama (opsional)</label><input id="lafal" placeholder="mis. Sarah dibaca “Sa-rah”"></div>
-      <button class="btn btn-gold" type="submit" style="justify-content:center">Kirim via WhatsApp ✦</button>
-      <p style="font-size:.74rem;color:var(--muted);text-align:center">Dengan memesan, kamu menyetujui <a href="#faq" style="color:var(--gold2);text-decoration:underline">syarat &amp; ketentuan</a> di bawah.</p>
-    </form>
-  </div>
-</section>
+<section class="final"><div class="wrap">
+  <div class="kicker" style="justify-content:center">Jangan tunda rasa sayangmu</div>
+  <h2>Siapa yang akan menangis bahagia <span class="g">karena kamu?</span></h2>
+  <p class="lead" style="margin:0 auto 40px">Dia mungkin sedang menunggu kata-kata itu. Biarkan lagu yang mengucapkannya.</p>
+  <a href="#pesan" class="btn btn-gold">Pesan lagu custom ✦</a>
+</div></section>
 
-<!-- FAQ & SYARAT -->
-<section id="faq">
-  <div class="wrap center">
-    <div class="eyebrow rv">Pertanyaan &amp; Ketentuan</div>
-    <h2 class="rv d1">Semua yang perlu <span class="gold-text">kamu ketahui.</span></h2>
-    <div class="faq" style="text-align:left">
-      <details open><summary>Bagaimana cara memesan?</summary><p>Isi formulir di atas atau chat WhatsApp kami. Ceritakan penerima, momen, dan kenangan yang ingin dimasukkan. Kami konfirmasi detailnya, kamu bayar, lalu kami mulai membuat lagunya.</p></details>
-      <details><summary>Berapa harganya dan apa saja yang termasuk?</summary><p>Rp 100.000 per lagu. Sudah termasuk lirik personal, file audio MP3, dan revisi hingga 3 kali.</p></details>
-      <details><summary>Bagaimana sistem revisi 3 kali?</summary><p>Setelah menerima versi pertama, kamu bisa meminta perbaikan hingga 3 kali, misalnya mengubah lirik, menambah atau mengurangi detail cerita, atau membetulkan pelafalan nama. Satu putaran revisi sebaiknya dikumpulkan dalam satu pesan agar rapi. Perubahan total konsep atau genre setelah lagu jadi dihitung sebagai pesanan baru.</p></details>
-      <details><summary>Berapa lama pengerjaannya?</summary><p>Estimasi 1–3 hari kerja setelah pembayaran dan detail cerita lengkap kami terima. Untuk kebutuhan mendesak (misalnya ulang tahun besok), hubungi kami lebih dulu lewat WhatsApp.</p></details>
-      <details><summary>Bagaimana pembayarannya?</summary><p>Pembayaran dilakukan di awal melalui transfer bank atau e-wallet. Detail rekening dikirim lewat WhatsApp setelah pesananmu dikonfirmasi. Produksi dimulai setelah pembayaran diterima.</p></details>
-      <details><summary>Bagaimana lagu dikirim?</summary><p>File dikirim melalui WhatsApp atau tautan unduhan pribadi. Kamu bebas meneruskannya kepada penerima sebagai kado.</p></details>
-      <details><summary>Apakah ada pengembalian dana?</summary><p>Karena lagu dibuat khusus untukmu, dana tidak dapat dikembalikan setelah produksi dimulai. Jika belum diproduksi, atau terjadi kendala teknis dari pihak kami yang tidak bisa diselesaikan lewat revisi, kami upayakan solusi terbaik secara adil.</p></details>
-      <details><summary>Apakah lagu ini dibuat dengan AI?</summary><p>Ya. Musik dibuat dengan bantuan teknologi AI generatif dan dikurasi langsung oleh kami agar sesuai ceritamu. Kami terbuka soal ini supaya kamu tahu persis apa yang kamu hadiahkan.</p></details>
-      <details><summary>Boleh dipakai untuk apa saja?</summary><p>Lagu dibuat untuk penggunaan personal: hadiah, diputar di acara pribadi, atau diunggah ke media sosialmu sendiri. Penjualan ulang atau penggunaan komersial lagu pesanan memerlukan persetujuan tertulis dari NadaKado.</p></details>
-      <details><summary>Apakah ceritaku aman?</summary><p>Cerita dan data yang kamu kirim hanya digunakan untuk membuat lagu pesananmu. Kami tidak membagikannya kepada pihak lain. Contoh lagu di situs ini hanya dipublikasikan dengan izin pemesan.</p></details>
-    </div>
-  </div>
-</section>
+<footer><div class="wrap">
+  <img src="NadaKado_Logo_Tone_Match%20(1).jpg" alt="NadaKado">
+  <div class="g" style="font-family:var(--serif);font-size:1.6rem;letter-spacing:.12em">NADA KADO</div>
+  <p style="margin:14px 0"><a href="https://wa.me/6289656684852" style="color:var(--gold2)">WhatsApp</a> &nbsp;✦&nbsp; <a href="https://instagram.com/nada.kado" style="color:var(--gold2)">Instagram</a></p>
+  <div>© <span id="yr"></span> NadaKado. Seluruh hak cipta dilindungi.</div>
+</div></footer>
 
-<!-- FINAL CTA -->
-<section class="final">
-  <div class="wrap">
-    <div class="eyebrow" style="justify-content:center">Jangan Tunda Rasa Sayangmu</div>
-    <h2>Siapa yang akan menangis bahagia <span class="gold-text">karena kamu?</span></h2>
-    <p class="lead" style="margin:0 auto 38px">Dia mungkin sedang menunggu kata-kata itu. Biarkan lagu yang mengucapkannya.</p>
-    <a href="#pesan" class="btn btn-gold">Pesan Lagu Custom ✦</a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <img src="NadaKado_Logo_Tone_Match%20(1).jpg" alt="NadaKado">
-    <div class="gold-text" style="font-family:var(--serif);font-size:1.6rem;letter-spacing:.1em">NADA KADO</div>
-    <div style="letter-spacing:.2em;text-transform:uppercase;font-size:.7rem">Lagu Custom untuk Momen Spesial</div>
-    <div class="socials">
-      <a href="https://wa.me/6289656684852" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://instagram.com/nada.kado" target="_blank" rel="noopener">Instagram</a>
-    </div>
-    <div>© <span id="yr"></span> NadaKado. Seluruh hak cipta dilindungi.</div>
-  </div>
-</footer>
-
-<a class="wa" href="https://wa.me/6289656684852?text=Halo%20NadaKado%2C%20saya%20ingin%20memesan%20lagu%20custom." target="_blank" rel="noopener" aria-label="Chat WhatsApp">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.7a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 1 1 8.4 4.7zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-1 1.2c-.2.2-.4.2-.7.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1 2.9 1.2 3.1c.1.2 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.600.7.600-.1 1.800-.7 2-1.400.3-.7.3-1.300.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
-  <span class="t">Chat Kami</span>
-</a>
+<a class="wa" href="https://wa.me/6289656684852?text=Halo%20NadaKado%2C%20saya%20ingin%20memesan%20lagu%20custom." target="_blank" rel="noopener" aria-label="Chat WhatsApp">✆ <span class="t">Chat kami</span></a>
 
 <script>
-// year
-document.getElementById('yr').textContent = new Date().getFullYear();
-
-// nav
+yr.textContent=new Date().getFullYear();
 const nav=document.getElementById('nav'),links=document.getElementById('links');
-addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40),{passive:true});
-document.getElementById('burger').onclick=()=>links.classList.toggle('open');
+addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40),{passive:true});
+burger.onclick=()=>links.classList.toggle('open');
 links.querySelectorAll('a').forEach(a=>a.onclick=()=>links.classList.remove('open'));
-
-// equalizer bars
-const bars=document.getElementById('bars');
-for(let i=0;i<34;i++){const b=document.createElement('i');b.style.animationDelay=(i*0.07)+'s';b.style.animationDuration=(0.9+Math.random()*0.9)+'s';bars.appendChild(b)}
-
-// reveal
+for(let i=0;i<34;i++){const b=document.createElement('i');b.style.animationDelay=i*.07+'s';b.style.animationDuration=.9+Math.random()*.9+'s';bars.appendChild(b)}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
-// ===== DAFTAR LAGU CONTOH =====
-// Edit di sini saja: file, judul, momen (tag), bahasa, keterangan.
-// Urutan selang-seling bahasa (EN/ID) dan momen supaya tidak monoton.
+// Edit daftar lagu di sini
 const SONGS=[
  {file:"Where My Heart Belongs (2).mp3",title:"Where My Heart Belongs",tag:"Anniversary & Cinta",lang:"English",desc:"Vokal pria untuk pasangan"},
  {file:"Cinta Ibu Memelukmu (1).mp3",title:"Cinta Ibu Memelukmu",tag:"Wisuda",lang:"Indonesia",desc:"Hadiah dari Ibu untuk anaknya"},
@@ -497,46 +328,29 @@ const SONGS=[
  {file:"Life Is Golden.mp3",title:"Life Is Golden",tag:"Apresiasi Hidup",lang:"English",desc:"Pengingat bahwa hidupnya berharga"},
  {file:"Dirimu (3).mp3",title:"Dirimu",tag:"Romantis",lang:"Indonesia",desc:"Lagu cinta untuk sang kekasih"},
  {file:"Celebrate Your Life.mp3",title:"Celebrate Your Life",tag:"Perayaan",lang:"English",desc:"Rayakan setiap langkah hidupnya"},
- {file:"Suspended Dreams.mp3",title:"Suspended Dreams",tag:"Instrumental",lang:"Piano",desc:"Tenang, elegan, tanpa vokal"}
-];
-const VISIBLE=5, list=document.getElementById('sampleList');
+ {file:"Suspended Dreams.mp3",title:"Suspended Dreams",tag:"Instrumental",lang:"Piano",desc:"Tenang, elegan, tanpa vokal"}];
+const VISIBLE=5,list=sampleList;let current=null;
 SONGS.forEach((x,i)=>{
-  const d=document.createElement('div');
-  d.className='sample rv'+(i>=VISIBLE?' hidden':'');
-  d.dataset.src=encodeURI(x.file);
-  d.innerHTML='<button class="play" aria-label="Putar '+x.title+'">▶</button><div class="meta"><b>'+x.title+'</b><div class="chips"><span class="chip">'+x.tag+'</span><span class="chip">'+x.lang+'</span></div><small style="margin-top:6px">'+x.desc+'</small><div class="track"><i></i></div></div>';
-  list.appendChild(d); io.observe(d);
-});
-const moreBtn=document.getElementById('moreBtn');
-moreBtn.onclick=()=>{
-  const open=moreBtn.dataset.open==='1';
-  list.querySelectorAll('.sample').forEach((el,i)=>{ if(i>=VISIBLE) el.classList.toggle('hidden',open); });
-  moreBtn.dataset.open=open?'0':'1';
-  moreBtn.textContent=open?'Tampilkan Semua Lagu ↓':'Tampilkan Lebih Sedikit ↑';
-};
-
-// audio samples
-let current=null;
-document.querySelectorAll('.sample').forEach(s=>{
-  const btn=s.querySelector('.play'),bar=s.querySelector('.track i');
-  const audio=new Audio();audio.preload='none';audio.src=s.dataset.src;
-  audio.addEventListener('timeupdate',()=>{bar.style.width=(audio.currentTime/(audio.duration||1)*100)+'%'});
-  audio.addEventListener('ended',()=>{btn.textContent='▶';bar.style.width='0'});
-  audio.addEventListener('error',()=>{document.getElementById('audioNote').textContent='Contoh audio sedang disiapkan. Silakan hubungi kami via WhatsApp untuk mendengarkan sampel.'});
+  const d=document.createElement('div');d.className='sample'+(i>=VISIBLE?' hidden':'');
+  d.innerHTML='<button class="play" aria-label="Putar '+x.title+'">▶</button><div class="meta"><b>'+x.title+'</b><div class="chips"><span class="chip">'+x.tag+'</span><span class="chip">'+x.lang+'</span></div><small>'+x.desc+'</small><div class="track"><i></i></div></div>';
+  list.appendChild(d);
+  const btn=d.querySelector('.play'),bar=d.querySelector('.track i'),a=new Audio();a.preload='none';a.src=encodeURI(x.file);
+  a.ontimeupdate=()=>bar.style.width=a.currentTime/(a.duration||1)*100+'%';
+  a.onended=()=>{btn.textContent='▶';bar.style.width='0';d.classList.remove('on')};
+  a.onerror=()=>audioNote.textContent='Contoh audio sedang disiapkan. Hubungi kami via WhatsApp untuk mendengarkan sampel.';
   btn.onclick=()=>{
-    if(current&&current!==audio){current.pause();document.querySelectorAll('.play').forEach(p=>p.textContent='▶')}
-    if(audio.paused){audio.play().catch(()=>{});btn.textContent='❚❚';current=audio}
-    else{audio.pause();btn.textContent='▶'}
+    if(current&&current.a!==a){current.a.pause();current.btn.textContent='▶';current.d.classList.remove('on')}
+    if(a.paused){a.play().catch(()=>{});btn.textContent='❚❚';d.classList.add('on');current={a,btn,d}}else{a.pause();btn.textContent='▶';d.classList.remove('on')}
   };
 });
+moreBtn.onclick=()=>{const open=moreBtn.dataset.open==='1';
+  list.querySelectorAll('.sample').forEach((el,i)=>{if(i>=VISIBLE)el.classList.toggle('hidden',open)});
+  moreBtn.dataset.open=open?'0':'1';moreBtn.textContent=open?'Tampilkan semua lagu ↓':'Tampilkan lebih sedikit ↑'};
 
-// order form -> WhatsApp
-document.getElementById('orderForm').addEventListener('submit',e=>{
-  e.preventDefault();
+orderForm.addEventListener('submit',e=>{e.preventDefault();
   const v=id=>document.getElementById(id).value.trim();
   const tgl=v('tgl')?new Date(v('tgl')).toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'}):'-';
-  const msg=
-`Halo NadaKado, saya ingin memesan lagu custom ✨
+  const msg=`Halo NadaKado, saya ingin memesan lagu custom ✨
 
 *Nama pemesan:* ${v('nama')}
 *Untuk (penerima):* ${v('penerima')}
@@ -550,8 +364,7 @@ document.getElementById('orderForm').addEventListener('submit',e=>{
 ${v('cerita')}
 
 Mohon info langkah pembayaran selanjutnya. Terima kasih 🙏`;
-  window.open('https://wa.me/6289656684852?text='+encodeURIComponent(msg),'_blank');
-});
+  window.open('https://wa.me/6289656684852?text='+encodeURIComponent(msg),'_blank')});
 </script>
 </body>
 </html>
