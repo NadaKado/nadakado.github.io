@@ -72,8 +72,8 @@ nav.s{background:rgba(4,10,25,.9);backdrop-filter:blur(14px);border-bottom:1px s
 .mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:64px}
 .m{border:1px solid var(--line);border-radius:200px 200px 6px 6px;overflow:hidden;background:linear-gradient(180deg,rgba(217,178,95,.06),transparent);transition:.5s}
 .m:hover{border-color:var(--gold);transform:translateY(-8px);box-shadow:0 30px 70px -30px rgba(217,178,95,.45)}
-.m .ph{height:270px;background:radial-gradient(circle at 50% 70%,rgba(217,178,95,.38),transparent 65%)}
-.m .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:1s}.m:hover .ph img{transform:scale(1.06)}
+.m .ph{aspect-ratio:4/5;background:radial-gradient(circle at 50% 70%,rgba(217,178,95,.38),transparent 65%)}
+.m .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:1s}.m:hover .ph img{transform:scale(1.06)}
 .m div.t{padding:20px 22px 26px;text-align:left}
 .m h3{font-size:1.5rem;color:var(--gold2)}.m p{font-size:.86rem;color:var(--muted)}
 /* steps */
@@ -142,9 +142,26 @@ footer img{width:80px;margin:0 auto 14px;border-radius:50%}
 .burger{display:block;z-index:70}.hero .bg{background-position:62% 30%}.row{grid-template-columns:1fr}form{padding:26px}.offer{background-attachment:scroll}.portrait{height:320px}}
 @media(max-width:560px){.mgrid,.why,.cinema{grid-template-columns:1fr}.cinema figure:first-child{grid-column:auto}.cinema{grid-template-rows:none;grid-auto-rows:340px}.wa .t{display:none}.wa{padding:16px}.stats{gap:26px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold3),var(--gold2));z-index:100}
+.seal{position:absolute;right:6vw;bottom:15vh;width:132px;z-index:3;animation:spin 36s linear infinite;opacity:.9}
+@keyframes spin{to{transform:rotate(360deg)}}
+.prestige{padding:0;min-height:100vh;display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.pbg{position:absolute;inset:-12% 0;z-index:-2;background:url('d61ec816-d88a-4a28-ab02-f1cba3370469.webp') 50% 38%/cover;will-change:transform}
+.prestige::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,10,25,.97),rgba(4,10,25,.72) 55%,rgba(4,10,25,.18)),linear-gradient(var(--ink),transparent 22%,transparent 78%,var(--ink))}
+.prestige .in{padding:150px 0;max-width:640px}
+.pillars{display:grid;gap:24px;margin-top:42px}
+.pillars div{border-left:1px solid var(--gold);padding-left:22px}
+.pillars b{font-family:var(--serif);font-size:1.55rem;color:var(--gold2);font-weight:600;display:block;line-height:1.2}
+.pillars span{font-size:.9rem;color:var(--muted)}
+.glow{background:radial-gradient(circle at 50% 55%,rgba(217,178,95,.3),transparent 62%)}
+.chk{list-style:none;display:grid;gap:12px;margin:26px 0 34px}.chk li{padding-left:32px;position:relative;font-size:.95rem}.chk li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+.cap{font-size:.74rem;color:var(--muted);font-style:italic;margin-top:8px}
+@media(max-width:900px){.seal{display:none}.prestige::before{background:linear-gradient(rgba(4,10,25,.82),rgba(4,10,25,.9))}}
 </style>
 </head>
 <body>
+<div class="progress" id="pg"></div>
 <nav id="nav"><div class="wrap nav-in">
   <a href="#top" class="brand"><img src="NadaKado_Logo_Tone_Match%20(1).jpg" alt="Logo NadaKado"><span class="g">NadaKado</span></a>
   <div class="links" id="links"><a href="#momen">Momen</a><a href="#cara">Cara Pesan</a><a href="#contoh">Dengarkan</a><a href="#harga">Harga</a><a href="#faq">FAQ</a><a href="#pesan" class="btn btn-gold" style="padding:12px 24px">Pesan Sekarang</a></div>
@@ -152,7 +169,7 @@ footer img{width:80px;margin:0 auto 14px;border-radius:50%}
 </div></nav>
 
 <header class="hero" id="top">
-  <div class="bg"></div><div class="lb t"></div><div class="lb b"></div>
+  <div class="bg"></div><div class="lb t"></div><div class="lb b"></div><svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><circle cx="60" cy="60" r="57" fill="rgba(4,10,25,.55)" stroke="#d9b25f" stroke-width=".8"/><circle cx="60" cy="60" r="33" fill="none" stroke="#d9b25f" stroke-width=".5"/><text font-family="Montserrat,sans-serif" font-size="8.2" letter-spacing="3.1" fill="#f3dc9a"><textPath href="#cp">NADAKADO ✦ SIGNATURE SONG ✦ ONE OF ONE ✦</textPath></text><text x="60" y="68" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="26" font-weight="700" fill="#d9b25f">N</text></svg>
   <div class="wrap"><div style="max-width:720px">
     <div class="bars" aria-hidden="true" id="bars"></div>
     <div class="kicker">Lagu custom untuk momen spesial</div>
@@ -183,8 +200,8 @@ Ulang Tahun <span>✦</span> Anniversary <span>✦</span> Wisuda <span>✦</span
   <div class="kicker rv">Setiap momen layak punya lagu</div>
   <h2 class="rv">Untuk siapa kado ini <span class="g">kamu siapkan?</span></h2>
   <div class="mgrid">
-    <div class="m rv"><div class="ph"><img src="b8fe793f-4633-4ca9-87c7-876a78704816.webp" alt="Kejutan ulang tahun dengan lagu custom" loading="lazy"></div><div class="t"><h3>Ulang Tahun</h3><p>Bukan sekadar “HBD”. Lagu dengan nama dan sifat khasnya.</p></div></div>
-    <div class="m rv"><div class="ph"><img src="4ed3726d-fd4e-496a-a094-d65d61cf9430.webp" alt="Pasangan merayakan anniversary" loading="lazy"></div><div class="t"><h3>Anniversary</h3><p>Perjalanan cinta kalian, dinyanyikan.</p></div></div>
+    <div class="m rv"><div class="ph"><img src="4ed3726d-fd4e-496a-a094-d65d61cf9430.webp" alt="Pasangan terharu mendengar lagu ulang tahun custom" loading="lazy"></div><div class="t"><h3>Ulang Tahun</h3><p>Bukan sekadar “HBD”. Lagu dengan nama dan sifat khasnya.</p></div></div>
+    <div class="m rv"><div class="ph"><img src="2a475b40-9e0b-4e26-bafe-e3beaad7326e.webp" alt="Pasangan mendengarkan lagu anniversary dengan kado eksklusif" loading="lazy"></div><div class="t"><h3>Anniversary</h3><p>Perjalanan cinta kalian, dinyanyikan.</p></div></div>
     <div class="m rv"><div class="ph"><img src="460362b0-4f45-4808-85b3-8300029421b2.webp" alt="Wisudawati menangis haru bersama orang tua" loading="lazy"></div><div class="t"><h3>Wisuda</h3><p>Apresiasi untuk perjuangan bertahun-tahun.</p></div></div>
     <div class="m rv"><div class="ph"><img src="1c91884c-e134-40bc-9056-f6dcccea6439.webp" alt="Ibu terharu bersama kedua anaknya" loading="lazy"></div><div class="t"><h3>Hari Ibu &amp; Ayah</h3><p>Terima kasih yang tersimpan, akhirnya terucap.</p></div></div>
     <div class="m rv"><div class="ph"><img src="e0b02d25-5b6a-4b0b-a982-c73bf09491de.webp" alt="Pasangan mendengarkan lagu bersama" loading="lazy"></div><div class="t"><h3>Valentine &amp; Wedding</h3><p>Ungkapan cinta yang tak akan ada duanya.</p></div></div>
@@ -229,6 +246,26 @@ Ulang Tahun <span>✦</span> Anniversary <span>✦</span> Wisuda <span>✦</span
   </div>
 </div></section>
 
+<section class="prestige" id="prestise"><div class="pbg" id="pbg"></div><div class="wrap"><div class="in rv">
+  <div class="kicker">Untuk yang menghargai detail</div>
+  <h2>Hadiah mewah dilupakan. <span class="g">Hadiah bermakna diwariskan.</span></h2>
+  <p class="lead" style="margin-top:22px">Bagi pasangan, orang tua, mentor, atau rekan yang sudah memiliki segalanya, tidak ada yang lebih berkelas daripada sesuatu yang tidak bisa dibeli di toko mana pun: sebuah lagu yang menyebut namanya.</p>
+  <div class="pillars">
+    <div><b>Satu-satunya di dunia</b><span>Setiap lagu ditulis sekali, untuk satu orang, dari satu cerita.</span></div>
+    <div><b>Momen pertama yang tak terulang</b><span>Detik saat ia mendengar namanya dinyanyikan akan diingat lebih lama dari hadiah apa pun.</span></div>
+    <div><b>Diputar ulang bertahun-tahun</b><span>Bukan benda yang disimpan di lemari, melainkan kenangan yang bisa diputar kapan saja.</span></div>
+  </div></div></div></section>
+
+<section class="unbox"><div class="wrap split">
+  <div class="glow rv"><img src="ad4f0cb8-3020-422e-80dd-ca7ee4ca03b4.webp" alt="Ilustrasi kado digital NadaKado dalam kotak eksklusif dengan pita emas" loading="lazy"><p class="cap c">Ilustrasi kado digital premium</p></div>
+  <div class="rv">
+    <div class="kicker">Kado digital premium</div>
+    <h2>Dikemas seperti hadiah, <span class="g">dirasakan seperti konser pribadi.</span></h2>
+    <p class="lead" style="margin-top:20px">Dari proses memesan sampai lagu sampai di tangan penerima, setiap detail dirancang agar terasa istimewa.</p>
+    <ul class="chk"><li>Lagu custom dengan nama &amp; cerita pilihanmu</li><li>Lirik personal, bukan template</li><li>File MP3 kualitas tinggi, siap dikirim sebagai kado</li><li>Revisi hingga 3 kali sampai kamu puas</li></ul>
+    <a href="#pesan" class="btn btn-gold">Pesan sekarang ✦</a>
+  </div></div></section>
+
 <section class="offer" id="harga"><div class="wrap c">
   <div class="kicker rv">Investasi kecil, kenangan seumur hidup</div>
   <h2 class="rv">Satu lagu. <span class="g">Satu harga.</span> Tanpa kejutan.</h2>
@@ -260,7 +297,7 @@ Ulang Tahun <span>✦</span> Anniversary <span>✦</span> Wisuda <span>✦</span
     <div class="kicker">Mulai sekarang</div>
     <h2>Ceritakan, <span class="g">kami yang menyanyikan.</span></h2>
     <p class="lead" style="margin-top:20px">Setelah formulir dikirim, WhatsApp terbuka dengan pesan yang sudah tersusun rapi. Tinggal tekan kirim.</p>
-    <div class="portrait"><img src="e0b02d25-5b6a-4b0b-a982-c73bf09491de.webp" alt="" loading="lazy"></div>
+    <div class="portrait"><img src="6c3be9d1-a43f-4922-b023-998238124160.webp" alt="Konsultasi personal NadaKado" loading="lazy"></div>
     <div class="cl"><span>☎</span><div><small style="color:var(--muted)">WhatsApp</small><br><a href="https://wa.me/6289656684852" target="_blank" rel="noopener">0896 5668 4852</a></div></div>
     <div class="cl"><span>◎</span><div><small style="color:var(--muted)">Instagram</small><br><a href="https://instagram.com/nada.kado" target="_blank" rel="noopener">@nada.kado</a></div></div>
   </div>
@@ -365,6 +402,10 @@ ${v('cerita')}
 
 Mohon info langkah pembayaran selanjutnya. Terima kasih 🙏`;
   window.open('https://wa.me/6289656684852?text='+encodeURIComponent(msg),'_blank')});
+
+const pg=document.getElementById('pg'),pbg=document.getElementById('pbg');
+addEventListener('scroll',()=>{pg.style.width=scrollY/(document.documentElement.scrollHeight-innerHeight)*100+'%';
+ const r=pbg.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)pbg.style.transform='translateY('+(r.top*-.12)+'px)'},{passive:true});
 </script>
 </body>
 </html>
