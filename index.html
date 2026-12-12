@@ -136,11 +136,11 @@ footer{padding:54px 0 calc(110px + env(safe-area-inset-bottom,0px));border-top:1
 footer img{width:96px;height:96px;aspect-ratio:1/1;object-fit:cover;margin:0 auto 16px;border-radius:50%;border:1px solid var(--gold)}
 .wa{position:fixed;right:22px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,var(--gold3),var(--gold2));color:#1a1204;padding:14px 22px;border-radius:60px;font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 14px 40px -8px rgba(217,178,95,.7)}
 .rv{opacity:0;transform:translateY(30px);transition:1.2s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
-@media(max-width:980px){.mgrid,.why{grid-template-columns:1fr 1fr}.cinema{grid-template-columns:1fr 1fr;grid-template-rows:300px 300px 300px}.cinema figure:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:980px){.mgrid,.why{grid-template-columns:1fr 1fr}.cinema{grid-template-columns:1fr 1fr;grid-template-rows:320px 320px 320px}.cinema figure:first-child{grid-column:auto;grid-row:span 2}.cinema figure:first-child img{object-position:50% 28%}}
 @media(max-width:900px){section{padding:90px 0}.split,.ogrid,.pricebox{grid-template-columns:1fr;gap:50px}.pricebox{gap:0}.pricebox .l{border-right:0;border-bottom:1px solid var(--line)}
 .links{position:fixed;inset:0 0 0 25%;background:var(--ink);flex-direction:column;justify-content:center;transform:translateX(100%);transition:.4s;border-left:1px solid var(--line)}.links.open{transform:none}
 .burger{display:block;z-index:70}.hero .bg{background-position:62% 30%}.row{grid-template-columns:1fr}form{padding:26px}.offer{background-attachment:scroll}.portrait{height:320px}}
-@media(max-width:560px){.mgrid,.why,.cinema{grid-template-columns:1fr}.cinema figure:first-child{grid-column:auto}.cinema{grid-template-rows:none;grid-auto-rows:340px}.wa .t{display:none}.wa{padding:16px}.stats{gap:26px}}
+@media(max-width:560px){.mgrid,.why,.cinema{grid-template-columns:1fr}.cinema{grid-template-rows:none;grid-auto-rows:auto}.cinema figure,.cinema figure:first-child{grid-column:auto;grid-row:auto;aspect-ratio:4/5}.wa .t{display:none}.wa{padding:16px}.stats{gap:26px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
 .progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold3),var(--gold2));z-index:100}
