@@ -158,6 +158,16 @@ footer img{width:80px;margin:0 auto 14px;border-radius:50%}
 .chk{list-style:none;display:grid;gap:12px;margin:26px 0 34px}.chk li{padding-left:32px;position:relative;font-size:.95rem}.chk li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
 .cap{font-size:.74rem;color:var(--muted);font-style:italic;margin-top:8px}
 @media(max-width:900px){.seal{display:none}.prestige::before{background:linear-gradient(rgba(4,10,25,.82),rgba(4,10,25,.9))}}
+
+.legacy{background:radial-gradient(ellipse at 50% 100%,rgba(217,178,95,.16),transparent 60%),linear-gradient(var(--ink),var(--navy) 60%,var(--ink));padding-bottom:0;overflow:hidden;border-top:1px solid var(--line)}
+.legacy .split{align-items:end;grid-template-columns:1.05fr 1fr;gap:50px}
+.legacy .fam{position:relative;margin-bottom:-2px}
+.legacy .fam::before{content:"";position:absolute;left:8%;right:8%;bottom:0;height:78%;border-radius:50% 50% 0 0;background:radial-gradient(circle at 50% 60%,rgba(217,178,95,.42),transparent 68%);border-top:1px solid var(--line)}
+.legacy .fam img{position:relative;width:100%;max-width:620px;margin:0 auto;-webkit-mask-image:linear-gradient(#000 88%,transparent);mask-image:linear-gradient(#000 88%,transparent)}
+.legacy .txt{padding-bottom:90px}
+.gens{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 34px;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--gold2)}
+.gens span+span::before{content:"✦";color:var(--gold3);margin-right:10px;font-size:.9rem}
+@media(max-width:900px){.legacy .split{grid-template-columns:1fr}.legacy .txt{padding-bottom:40px;order:-1}}
 </style>
 </head>
 <body>
@@ -334,6 +344,16 @@ Ulang Tahun <span>✦</span> Anniversary <span>✦</span> Wisuda <span>✦</span
   <p class="lead" style="margin:0 auto 40px">Dia mungkin sedang menunggu kata-kata itu. Biarkan lagu yang mengucapkannya.</p>
   <a href="#pesan" class="btn btn-gold">Pesan lagu custom ✦</a>
 </div></section>
+
+<section class="legacy"><div class="wrap split">
+  <div class="fam rv"><img src="cb89026d-be2d-413c-b51b-a62da58ae741.webp" alt="Tiga generasi keluarga terharu bersama mendengarkan lagu NadaKado" loading="lazy"></div>
+  <div class="txt rv">
+    <div class="kicker">Warisan keluarga</div>
+    <h2>Satu lagu. <span class="g">Dikenang tiga generasi.</span></h2>
+    <p class="lead" style="margin-top:20px">Lagu tentang Ibu akan diputar anaknya, lalu cucunya. Suara dan nama yang dinyanyikan hari ini menjadi bagian dari cerita keluarga: dikenang, diputar ulang, dan diwariskan.</p>
+    <div class="gens"><span>Kakek &amp; Nenek</span><span>Ayah &amp; Ibu</span><span>Anak &amp; Cucu</span></div>
+    <a href="#pesan" class="btn btn-gold">Mulai warisan keluargamu ✦</a>
+  </div></div></section>
 
 <footer><div class="wrap">
   <img src="NadaKado_Logo_Tone_Match%20(1).jpg" alt="NadaKado">
